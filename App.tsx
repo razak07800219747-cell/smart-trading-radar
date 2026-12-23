@@ -31,7 +31,7 @@ import { OfflineIndicator } from './components/OfflineIndicator';
 import { StepIndexSearchBar } from './components/StepIndexSearchBar';
 import { CORE_SYMBOLS, SearchInstrument } from './utils/universalMarketCatalog';
 import { StepIndexItem, isDerivSymbolCode, resolveCanonicalDerivSymbol } from './utils/derivStepIndices';
-import { useDerivLiveStream } from './hooks/useDerivLiveStream';
+
 import { PreviousDayOhlc, getUtcDayKey, writeCachedDailyOhlc } from './utils/pivotPoints';
 import {
   AlertCondition,
